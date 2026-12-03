@@ -215,7 +215,7 @@ tool completely — there is no uninstaller and no registry entry.
 | **License** | Shared under the MIT License |
 | **Instructions** | the button in the Quick Start section |
 
-*Updated 2026-12-02 · Shared under the MIT License*
+*Updated 2026-12-03 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-02*
+*Last updated: 2026-12-03*
